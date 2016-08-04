@@ -1,7 +1,7 @@
 Welcome to the WeblogChallenge wiki!
 
 ###README by Nicholas Ling:
->NOTE:The code could only be run in the spark shell.I did some tests for my code, but there's a time limitation, so I give up committing the unit test.I refer to the website, there's a test framework for spark - "https://github.com/holdenk/spark-testing-base". Then could write the tests and make regression testing every time.
+>NOTE:The current code could only be run in the spark shell. I did some tests for my code, but there's a time limitation, so I give up committing the unit test.I refer to the website, there's a test framework for spark - "https://github.com/holdenk/spark-testing-base". Then could write the tests and make regression testing every time.
 
 1. unzip and change the data filename to raw.txt(it seems unnecessary to unzip the file).
 2. move the data file to the home directory of spark.
