@@ -1,9 +1,9 @@
 Welcome to the WeblogChallenge wiki!
 
-###README:
+###README by Nicholas Ling:
 >NOTE:The code could only be run in the spark shell.
 
-1. unzip and change the data filename to raw.txt(it seems unnecessary to unzip the file but for safety issue).
+1. unzip and change the data filename to raw.txt(it seems unnecessary to unzip the file).
 2. move the data file to the home directory of spark.
 3. open the spark shell.
 4. copy the content from sessionization.scala to spark shell.
