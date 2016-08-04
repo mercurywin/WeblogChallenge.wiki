@@ -10,7 +10,7 @@ Welcome to the WeblogChallenge wiki!
 5. execute it then you could get the answers.
 
 
-There're some test cases I made:
+There're some test cases I've made:
 
 1. upset the order of the dataset;
 2. pickup some lines with the same client ip, and modify the request time in order to test sessionized results.
