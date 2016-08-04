@@ -8,3 +8,8 @@ Welcome to the WeblogChallenge wiki!
 3. open the spark shell.
 4. copy the content from sessionization.scala to spark shell.
 5. execute it then you could get the answers.
+
+
+There're some test cases I made:
+1. upset the order of the dataset;
+2. pickup some lines with the same client ip, and modify the request time in order to test sessionized results.
